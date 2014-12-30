@@ -14,10 +14,7 @@ I evaluated two different languages to continue my work: D and Go. I was already
 Current situation
 -----------------
 
-I have mainly worked with engine internals, especially thinking,
-designing and experimenting architecture. That work is far from
-done, you can read my TODO file to get some idea about the
-work to be done:
+I have mainly worked with engine internals, especially thinking, designing and experimenting architecture. That work is far from done, you can read my TODO file to get some idea about the work to be done:
 
    [engine/doc/TODO](https://github.com/mkoskim/games/blob/master/engine/doc/TODO)
 
@@ -27,9 +24,9 @@ If you look to [projects/](https://github.com/mkoskim/games/blob/master/projects
 
 Currently there are three projects that I use to evaluate my engine:
 
-   * [projects/pacman](https://github.com/mkoskim/games/blob/master/projects/pacman): this is plain old pacman. When I make larger changes to engine architecture, I first try to make pacman working again.
+   * [testbench/pacman](https://github.com/mkoskim/games/blob/master/testbench/pacman): this is plain old pacman. When I make larger changes to engine architecture, I first try to make pacman working again.
      
-   * [projects/wolfish](https://github.com/mkoskim/games/blob/master/projects/wolfish): Wolfenstein-like FPS pseudo 3D game project. In a way, this is just small step from pacman-like pure 2D maze game to 3D world. I have used this game project to examine various basic 3D rendering issues (like normal mapping).
+   * [testbench/wolfish](https://github.com/mkoskim/games/blob/master/testbench/wolfish): Wolfenstein-like FPS pseudo 3D game project. In a way, this is just small step from pacman-like pure 2D maze game to 3D world. I have used this game project to examine various basic 3D rendering issues (like normal mapping).
 
    * projects/cylinderium: Cylinderium is the first more originel
      game idea. It is aimed to be Uridium-like shoot'em up with
