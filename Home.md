@@ -10,7 +10,9 @@ Currently, I have mainly worked with engine internals, especially thinking, desi
 
 You can also take a look to [engine/doc/CHANGELOG](https://github.com/mkoskim/games/blob/master/engine/doc/CHANGELOG) to see things that have been worked with and somewhat solved.
 
-Game projects are now separated to two different directories:
+Game projects are now separated to three different directories:
+
+* [demo/](https://github.com/mkoskim/games/blob/master/demo/) Simple demos/sketches for various purposes.
 
 * [testbench/](https://github.com/mkoskim/games/blob/master/testbench/) This directory contains some small, simple game projects to be used to test and develop game engine features. These act more like game engine unit tests.
 
