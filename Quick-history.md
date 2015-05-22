@@ -1,7 +1,7 @@
 Quick history
 -------------
 
-Programming has always been one of my hobbies, and programming games has always had a place in my heart. At Sep 2014, I started to make a game, and it was clear at the beginning that I put reusable parts to separate directory tree to ease making other games.
+Programming has always been one of my hobbies, and programming games has always had a place in my heart. At Sep 2014, I started - once again - making a game, and it was clear at the beginning that I put reusable parts to separate directory tree to ease making other games.
 
 I started with Python and SDL (CPU side rendering). It came soon clear that it is too slow for my purposes, so I switched to Python + OpenGL. I tried some game engines, but professional ones were too complex, and I didn't like the lightweight ones I tried.
 
