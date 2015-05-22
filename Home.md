@@ -4,7 +4,11 @@
 
 * Engine development is driven by the needs from game projects.
 
-Currently, I have mainly worked with engine internals, especially thinking, designing and experimenting architecture. That work is far from done, you can read my TODO file to get some idea about the work to be done:
+Currently, I have mainly worked with engine internals, especially thinking, designing and experimenting architecture. Some sort of architectural description can be found here:
+
+[Engine Architecture (googledocs)](https://drive.google.com/open?id=1naIU1XoFX2Qmj-EIo02rn3QQdQ-95cXKt9H4fcCajGo&authuser=0)
+
+That work is far from done, you can read my TODO file to get some idea about the work to be done:
 
    [engine/doc/TODO](https://github.com/mkoskim/games/blob/master/engine/doc/TODO)
 
