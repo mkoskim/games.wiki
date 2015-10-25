@@ -4,6 +4,12 @@
 
 * Engine development is driven by the needs from game projects.
 
+As engine part is heavily dictated by my preferences, it is tailored for:
+
+* Single window games
+
+* Game controller
+
 Currently, I have mainly worked with engine internals, especially thinking, designing and experimenting architecture. Some sort of architectural description can be found here:
 
 [Engine Architecture (googledocs)](https://drive.google.com/open?id=1naIU1XoFX2Qmj-EIo02rn3QQdQ-95cXKt9H4fcCajGo&authuser=0)
@@ -103,4 +109,3 @@ waste for debugging. For the same reason, I try not to expose unstable
 interfaces outside - I know it is too tempting for me to use shortcuts,
 and then debug several days only to find a 'stupid user error' - and
 if I do that, I try to keep it as temporal solution.
-
