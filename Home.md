@@ -6,7 +6,7 @@
 
 As engine part is heavily dictated by my preferences, it is tailored for:
 
-* Single window games
+* Single window, single player games
 
 * Game controller
 
