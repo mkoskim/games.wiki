@@ -26,4 +26,6 @@ So, here we are now: I need, I absolutely need to work to get Lua and ASSIMP to 
 
 - - -
 
-Assets... ASSIMP... Lua... To be written.
+Sketching... Other readings:
+
+https://github.com/mkoskim/games/wiki/Assets:-Coordinate-System
