@@ -8,7 +8,7 @@ To get one, you have basically three options:
 1. some of your friends are willing to do that for you, or
 1. you pay someone to do it.
 
-**Do it yourself?** Learning to use 3D modeling tools to create a beautiful by myself has revealed to be a huge job. With full time job and all the free time activities - like programming - I have seen that I just don't have enough time to priorize learning 3D modeling high enough to make it happen any time soon.
+**Do it yourself?** Learning to use 3D modeling tools to create a beautiful assets by myself has revealed to be a huge job. With full time job and all the free time activities - like programming - I have seen that I just don't have enough time to prioritize learning 3D modeling skills high enough to make it happen any time soon.
 
 **Ask someone to do it?** To the second option, I am too shy to ask some of my friends to do me such huge favor, and yea, sadly I can't put much money to get a 3D asset for my freetime project.
 
